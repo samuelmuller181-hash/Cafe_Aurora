@@ -12,6 +12,11 @@
   --bege-card: #f1e0cf;
   --burlywood-card: burlywood
 }
+
+html{
+  scroll-behavior: smooth;
+}
+
 body {
   font-family: "Segoe UI", Arial, sans-serif;
   background-color: var(--creme);
@@ -30,10 +35,10 @@ body {
   color: var(--cafe-escuro);
 }
 .cabecalho {
+  background-color: var(--cafe-escuro);
   position: sticky;
   top: 0;
   z-index: 1000;
-  background-color: var(--cafe-escuro);
   padding: 20px;
   padding-right: 3%;
   font-size: 1.2rem;
@@ -43,6 +48,10 @@ body {
   font-size: 200%;
   white-space: nowrap; 
 }
+.Aurora span{
+  color: var(--laranja);
+}
+
 .menu_lista {
   display: flex;
   align-items: center;
